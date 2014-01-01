@@ -14,15 +14,15 @@ Targeting Windows, you can choose either C++ or Neko. Using C++ will be best for
 
 Theoretically, Neko could also be used for cross-desktop builds (such as Windows from Mac) but there are some minor issues that would need to be resolved for Neko to find its library dependencies.
 
-Compatibility
--------------
-
-All Win32 versions of Windows, from Windows XP through the current generation of Windows 8 desktop. Software, OpenGL 1 and OpenGL 2+ graphics are supported.
-
 Architectures
 -------------
 
 Windows builds are currently 32-bit, Win32. For compatibility, we have chosen not to make special 64-bit Windows builds. There is some support in the codebase for Windows RT, but this is not officially supported.
+
+Compatibility
+-------------
+
+All Win32 versions of Windows, from Windows XP through the current generation of Windows 8 desktop. Software, OpenGL 1 and OpenGL 2+ graphics are supported.
 
 Components
 ----------
