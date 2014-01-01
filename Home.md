@@ -9,7 +9,7 @@ Platform Documentation:
  * [Linux](https://github.com/openfl/lime/wiki/Linux)
  * [iOS](https://github.com/openfl/lime/wiki/iOS)
  * [Android](https://github.com/openfl/lime/wiki/Android)
- * BlackBerry
+ * [BlackBerry](https://github.com/openfl/lime/wiki/BlackBerry)
  * Tizen
  * Emscripten
  * HTML5
