@@ -1,3 +1,0 @@
- * Audio API completion. Native support has been implemented, but is not the final API. HTML5 support is coming in the future.
- * Gamepad binding API, completing the bindings for controllers on each platform, as well as adding more default mapping types (XBox controller, PS3, PS4, etc). The native layer currently supports game input, but additional improvements there are also planned.
- * General API completion and polishing for 1.0
