@@ -8,7 +8,7 @@ Platform-Specific Documentation:
  * [Mac](https://github.com/openfl/lime/wiki/Mac)
  * [Linux](https://github.com/openfl/lime/wiki/Linux)
  * [iOS](https://github.com/openfl/lime/wiki/iOS)
- * Android
+ * [Android](https://github.com/openfl/lime/wiki/Android)
  * BlackBerry
  * Tizen
  * Emscripten
