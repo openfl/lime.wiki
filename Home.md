@@ -1,6 +1,6 @@
 Welcome to the Lime wiki!
 
- * [Lime Wrapper 1.0 Roadmap](https://github.com/openfl/lime/wiki/Lime-Wrapper-1.0-Roadmap)
+ * [Roadmap](https://github.com/openfl/lime/wiki/Roadmap)
 
 Platform-Specific Documentation:
 
