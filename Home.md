@@ -6,7 +6,7 @@ Platform-Specific Documentation:
 
  * [Windows](https://github.com/openfl/lime/wiki/Windows)
  * [Mac](https://github.com/openfl/lime/wiki/Mac)
- * Linux
+ * [Linux](https://github.com/openfl/lime/wiki/Linux)
  * iOS
  * Android
  * BlackBerry
