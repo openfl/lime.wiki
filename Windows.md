@@ -3,6 +3,10 @@ Dependencies
 
 If you decide to target C++ on Windows, you will need to have Visual Studio C++ installed. We recommend using Visual Studio C++ Express 2010, which is a free download and has support for Windows XP through current versions of Windows.
 
+You can use "lime setup" to help automate the install:
+
+    lime setup windows
+
 Targets
 -------
 
