@@ -8,7 +8,7 @@ This will use C++ by default. You can target Neko using the "-neko" flag:
 
     lime test mac -neko
 
-Theoretically, cross-desktop builds (such as Windows from Mac) could be supported using Neko, but currently there are a few small issues that prevent this from fully working.
+Theoretically, cross-desktop builds (such as Mac from Windows) could be supported using Neko, but currently there are a few small issues that prevent this from fully working.
 
 Lime supports both 32- and 64-bit builds for Mac, and will use the host architecture of your system by default. Practically, this usually means that Lime will be using 64-bit, which is all that current Mac OS X versions support. Since backwards compatibility is more difficult to support for Mac, Lime is tested for OS X 10.7 and greater, but may work for 10.6 as well.
 
