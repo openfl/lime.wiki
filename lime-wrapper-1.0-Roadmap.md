@@ -1,5 +1,3 @@
-Roadmap for the lime wrapper portion : 
-
-- Audio api completion. Native is implemented but not final API. HTML5 is coming soon.
-- Gamepad binding API, complete the bindings for the controllers on each platform, and add more default mapping types (i.e PS3, PS4, Xbox One, etc).
-- General API completion and lock down for 1.0
+ * Audio API completion. Native support has been implemented, but is not the final API. HTML5 support is coming in the future.
+ * Gamepad binding API, completing the bindings for controllers on each platform, as well as adding more default mapping types (XBox controller, PS3, PS4, etc). The native layer currently supports game input, but additional improvements there are also planned.
+ * General API completion and polishing for 1.0
