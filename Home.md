@@ -2,7 +2,7 @@ Welcome to the Lime wiki!
 
  * [Roadmap](https://github.com/openfl/lime/wiki/Roadmap)
 
-Platform-Specific Documentation:
+Platform Documentation:
 
  * [Windows](https://github.com/openfl/lime/wiki/Windows)
  * [Mac](https://github.com/openfl/lime/wiki/Mac)
