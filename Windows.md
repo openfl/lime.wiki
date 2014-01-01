@@ -1,4 +1,32 @@
-In order to target Windows, you may use either C++ or Neko. Native C++ should result in the best performance, and is recommended when distributing to users. Neko can be valuable, because it leverages the same native layer for Lime, but the application code is compiled instantly for the Neko VM. This should mean almost instant compile-times, and being a VM, sometimes a logical error in your project can be more easily found when testing there.
+Dependencies
+------------
+
+If you decide to target C++ on Windows, you will need to have Visual Studio C++ installed. We recommend using Visual Studio C++ Express 2010, which is a free download and has support for Windows XP through current versions of Windows.
+
+Targets
+-------
+
+Targeting Windows, you can choose either C++ or Neko. Using C++ will be best for performance, and is recommended when making releases as well as performance testing. Neko is valuable because it compiles almost instantly, which is valuable during development, and since it is a virtual machine it can sometimes provide a stack trace where native C++ may hard crash (such as a NULL pointer exception).
+
+Theoretically, Neko could also be used for cross-desktop builds (such as Windows from Mac) but there are some minor issues that would need to be resolved for Neko to find its library dependencies.
+
+Architectures
+-------------
+
+Currently all Windows builds are 32-bit, to maximize compatibility. They are targeting Win32, so they will not be compatible with the Windows 8 "modern" interface or Windows RT devices right now.
+
+Components
+----------
+
+We use SDL 2 to handle windowing, events and input on Windows. We use OpenAL-Soft to handle audio.
+
+Future
+------
+
+We have made strides to support Windows RT, but these targets require DirectX for rendering. We are watching the ANGLE project, for a possible opportunity to run OpenGL on these targets.
+
+Compiling
+---------
 
 You can use "windows" as the target when using "lime" commands:
 
@@ -7,9 +35,3 @@ You can use "windows" as the target when using "lime" commands:
 This will use C++ by default. You can target Neko using the "-neko" flag:
 
     lime test windows -neko
-
-Theoretically, cross-desktop builds (such as Windows from Mac) could be supported using Neko, but currently there are a few small issues that prevent this from fully working.
-
-Currently, Windows uses only 32-bit builds, and supports all versions of Windows from XP to current. You will need to install Visual Studio C++ in order to make C++ builds, we recommend using Visual Studio C++ Express 2010, which is free, and supports XP and up, simply. Installing newer versions can sometimes affect backward compatibility.
-
-The windowing is handled by SDL 2, so issues (or improvements) in access to the platform, in event input or unique elements of the platform may flow from there. Currently, all desktop builds for Windows use Win32, so they are not compatible with the Windows "modern" interface of Windows 8. Exploration has been made to consider support of Windows RT, the primary barrier is that Windows RT does not support OpenGL. Although it may be possible to support DirectX, it is much more practical to continue a single rendering API. For this reason, we have been watching the ANGLE project, but for now, Windows support is only for Windows desktop.
