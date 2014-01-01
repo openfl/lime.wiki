@@ -2,10 +2,10 @@ Welcome to the Lime wiki!
 
  * [Roadmap](https://github.com/openfl/lime/wiki/Lime-Wrapper-1.0-Roadmap)
 
-Platforms:
+Platform-Specific Documentation:
 
  * [Windows](https://github.com/openfl/lime/wiki/Windows)
- * Mac
+ * [Mac](https://github.com/openfl/lime/wiki/Mac)
  * Linux
  * iOS
  * Android
