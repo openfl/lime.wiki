@@ -11,7 +11,7 @@ Platform Documentation:
  * [Android](https://github.com/openfl/lime/wiki/Android)
  * [BlackBerry](https://github.com/openfl/lime/wiki/BlackBerry)
  * [Tizen](https://github.com/openfl/lime/wiki/Tizen)
- * Emscripten
+ * [Emscripten](https://github.com/openfl/lime/wiki/Emscripten)
  * HTML5
  * webOS
  * Flash
