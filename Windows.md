@@ -18,7 +18,7 @@ Currently all Windows builds are 32-bit, to maximize compatibility. They are tar
 Components
 ----------
 
-We use SDL 2 to handle windowing, events and input on Windows. We use OpenAL-Soft to handle audio.
+We use SDL 2 to handle windowing, events and input on Windows, and OpenAL-Soft for audio. Other dependencies include libjpeg, libpng, Freetype and cURL.
 
 Future
 ------
