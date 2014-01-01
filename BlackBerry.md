@@ -14,6 +14,8 @@ You can use "lime setup" to automate the install and configuration of certificat
 
 You may have difficulty using the newest versions of the BlackBerry 10 Native SDK, due to (mostly positive) changes in the design of the SDK, and the steps to create certificates. If you have any issues, we recommend you use an older version of the SDK. The "setup" command should install the Tablet OS version, which should perform just as well.
 
+You must run "lime setup blackberry" even if you have a native SDK installed, so the command-line tools know where to find the SDK, which IP address to use when targeting a device, etc.
+
 Targets
 -------
 
