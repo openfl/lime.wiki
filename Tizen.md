@@ -1,34 +1,36 @@
 Compatibility
 -------------
 
-Lime is compatible with Tizen 2.2 devices
+Support is tested for the Tizen 2.2 developer device, as well as the device simulator. This should be compatible with Tizen devices releasing in 2014.
 
 Dependencies
 ------------
 
-You must have the Tizen SDK installed. You can use "lime setup" to open a download page, then to tell the command-line tools where your SDK is located:
+You must have the Tizen SDK installed. You can use "lime setup" to open the download page, but most importantly, to tell the command-line tools where you have installed the SDK:
 
     lime setup tizen
 
 Targets
 -------
 
-Both Tizen devices and the Tizen device simulator are supported.
+Tizen 2.2 devices and the device simulator are supported.
 
 Architectures
 -------------
 
-armv7 and x86, for device and device simulators, respectively.
+Both armv7 and x86 architectures are used, for the device and device simulator targets, respectively.
 
 Components
 ----------
 
-We had to use custom windowing in order to support Tizen, but OpenAL support is included with the platform, so we use the system version. Other dependencies include libjpeg, libpng, Freetype and cURL.
+We use custom windowing for Tizen, and the official OpenAL library included in the platform for sound. Other dependencies include libjpeg, libpng, Freetype and cURL.
 
 Future
 ------
 
-In addition to supporting nuanced improvements for Tizen, which may become more apparent over time (or as the platform continues to develop), the primary missing feature for Tizen is accelerometer support. Whenever implemented (even in stub form) adding accelerometer support would crash devices instantly. We're inclined to believe this is a platform bug, and will be watching this with upcoming Tizen SDK releases.
+Since Tizen is a new platform for us, we expect to see minor (nuanced) changes or improvements over time.
+
+One main feature is not supported, adding support accelerometer sensor data instantly crashed (in stub form, even) each application we tested. We believe this is a Tizen bug (or an error in documentation), and will watch upcoming releases for a fix.
 
 Compiling
 ---------
