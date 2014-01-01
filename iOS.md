@@ -1,3 +1,38 @@
+Compatibility
+-------------
+
+Lime is currently targeting iOS 5 and greater. At the rate of adoption (and discarding older devices) this seems sufficient. If needed, with modification the codebase can target versions as old as iOS 3.
+
+Dependencies
+------------
+
+You need a recent version of Xcode installed, which you can download from the Mac App Store. You should not have to install the Xcode command-line tools to use the Mac target. If you do, please report this as a bug.
+
+Targets
+-------
+
+You can target both an iOS device or an iOS device simulator. 
+
+Architectures
+-------------
+
+armv6, armv7 and x86 are supported, through (practically) only armv7 and x86 are used, because of the minimum iOS 5 requirement, armv6 devices are excluded.
+
+Components
+----------
+
+Windowing is handled using a custom Objective-C stage (which connects to the rest of the C++ Lime codebase), which supports software, OpenGL ES 1.1 and OpenGL ES 2 graphics, though OpenGL ES 2 is used by default. Audio uses AVAudioPlayer or OpenAL, depending on the format, both included with the operating system. Other dependencies include libjpeg, libpng, Freetype and cURL.
+
+Future
+------
+
+Apple does not provide tools to deploy to either a simulator or a device without manually pressing the button in Xcode. We prefer to be able to automate this from the Lime tools, similar to other platforms, so we have helped support the [ios-deploy](https://github.com/openfl/ios-deploy) and [ios-sim](https://github.com/openfl/ios-sim) projects.
+
+If you encounter issues during deployment, improvements in these projects would be appreciated. In the event that they do not work as needed, use "lime update ios" instead of "lime build", "lime run" or "lime test" to open a generated Xcode project which you can run manually.
+
+Compiling
+---------
+
 You may use the "ios" target when using "lime" commands:
 
     lime test ios
@@ -6,12 +41,6 @@ If you would prefer to target the iOS simulator rather than a device, add the "-
 
     lime test ios -simulator
 
-When you use "test", the Lime tools will use [ios-deploy](https://github.com/openfl/ios-deploy) to attempt to install on a connected iOS device or [ios-sim](https://github.com/openfl/ios-sim) to install to the iOS simulator. Neither is perfect, Apple prefers not to officially support any tools in order to deploy to their platform from the command-line. These tools (especially ios-deploy) use private unpublished Apple APIs to try to accomplish what Xcode does under the hood.
+You can also specify "-ipad" to request an iPad simulator, instead of a phone
 
-Unlike other platform targets, the Lime tools generate an Xcode project, which is much more difficult to maintain, but is essential to use xcode-build and other tools. If you use "lime update ios", the tools will generate this template, then open the project in Xcode, so you can manually build or adjust settings. However, similar to other platforms, the Lime tools are designed primarily to target iOS without manually pushing buttons. "lime build" will use xcode-build instead, and "lime run" or "lime test" (which combine the former commands) will attempt to sign and install the application automatically.
-
-If you experience issues deploying titles, please help support the ios-deploy and ios-sim projects, or see if the upstream versions have received any relevant fixes we could use. Please understand that the issue here is Apple, and the limits they place on their tools.
-
-Lime targets iOS 5 and greater. It supports armv6 and armv7 builds (in addition to x86 for simulator builds) but practically speaking only armv7 is used/required due to the minimum OS requirement.
-
-Most of Lime is written in C++, but the iOS target has a unique Objective-C stage to handle the windowing and some platform features. The iOS target supports OpenGL ES 2.0, OpenGL ES 1.1 and software rendering, but OpenGL ES 2.0 is used by default.
+    lime test ios -simulator -ipad
