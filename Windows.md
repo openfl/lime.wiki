@@ -14,10 +14,15 @@ Targeting Windows, you can choose either C++ or Neko. Using C++ will be best for
 
 Theoretically, Neko could also be used for cross-desktop builds (such as Windows from Mac) but there are some minor issues that would need to be resolved for Neko to find its library dependencies.
 
+Compatibility
+-------------
+
+All Win32 versions of Windows, from Windows XP through the current generation of Windows 8 desktop. Software, OpenGL 1 and OpenGL 2+ graphics are supported.
+
 Architectures
 -------------
 
-Currently all Windows builds are 32-bit, to maximize compatibility. They are targeting Win32, so they will not be compatible with the Windows 8 "modern" interface or Windows RT devices right now.
+Windows builds are currently 32-bit, Win32. For compatibility, we have chosen not to make special 64-bit Windows builds. There is some support in the codebase for Windows RT, but this is not officially supported.
 
 Components
 ----------
@@ -27,7 +32,7 @@ We use SDL 2 to handle windowing, events and input on Windows, and OpenAL-Soft f
 Future
 ------
 
-We have made strides to support Windows RT, but these targets require DirectX for rendering. We are watching the ANGLE project, for a possible opportunity to run OpenGL on these targets.
+We have made strides to support Windows RT (for compatibility with Windows 8 "modern" or Windows Phone 8), but these targets require DirectX for rendering. We are watching the ANGLE project, for a possible opportunity to run OpenGL on these targets. This would also be helpful if we target Xbox.
 
 Compiling
 ---------
