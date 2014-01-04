@@ -1,4 +1,4 @@
-Welcome to the Lime wiki!
+Welcome to the lime wiki!
 
  * [Roadmap](https://github.com/openfl/lime/wiki/Roadmap)
 
