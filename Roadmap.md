@@ -86,6 +86,7 @@ General
 =======
 
  * Continue refactor of native C++ layer, putting classes and headers in their own files
+ * Move more functionality (as logical) into the Lime layer from OpenFL
  * Continued improvement of documentation
  * Expansion of unit testing
  * Improvements to continuous integration for faster releases (and development builds)
