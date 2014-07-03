@@ -8,9 +8,13 @@ if you modify any of the source for the supporting libraries while debugging, yo
 /usr/lib/haxe/lib/nme-dev/1,3,2/tools/Build.hx
 
 Script file to edit, in my case I needed to edit buildSDL2 function to exclude
-      //untar(dir,"SDL2-" + inVer + ".tgz");
-      //copy("patches/SDL2/SDL_cocoawindow.m", dir+"/src/video/cocoa/SDL_cocoawindow.m");
+
+`//untar(dir,"SDL2-" + inVer + ".tgz");`
+
+`//copy("patches/SDL2/SDL_cocoawindow.m", dir+"/src/video/cocoa/SDL_cocoawindow.m");`
 
 lime rebuild command executes via precompiled neko build script, so you need to recompile Build.hx
-cd /usr/lib/haxe/lib/nme-dev/1,3,2/tools/build
-haxe compile.hxml 
+
+`cd /usr/lib/haxe/lib/nme-dev/1,3,2/tools/build`
+
+`haxe compile.hxml`
