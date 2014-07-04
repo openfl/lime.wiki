@@ -5,7 +5,7 @@ lime rebuild -debug -verbose -Ddebug
 
 if you modify any of the source for the supporting libraries while debugging, you will want to modify the build script which re-untar's the source files when builds occur.
 
-/usr/lib/haxe/lib/nme-dev/1,3,2/tools/Build.hx
+/usr/lib/haxe/lib/nme-dev/1,3,2/tools/build/Build.hx
 
 Script file to edit, in my case I needed to edit buildSDL2 function to exclude
 
