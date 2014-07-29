@@ -18,3 +18,5 @@ lime rebuild command executes via precompiled neko build script, so you need to 
 `cd /usr/lib/haxe/lib/nme-dev/1,3,2/tools/build`
 
 `haxe compile.hxml`
+
+you will need to rename the debug version of the library to the release name, it appears that the debug configuration does not check for debug builds of support libraries
