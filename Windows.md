@@ -1,3 +1,9 @@
+Installation
+============
+
+First install the latest version of [Haxe](https://linkify.me/g6PMaeX).
+
+
 Compatibility
 -------------
 
