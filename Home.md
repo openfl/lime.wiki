@@ -1,6 +1,10 @@
-Welcome to the lime wiki!
+Installation
+============
 
- * [Roadmap](https://github.com/openfl/lime/wiki/Roadmap)
+First install the latest version of [Haxe](https://linkify.me/g6PMaeX).
+
+
+
 
 Platform Documentation:
 
